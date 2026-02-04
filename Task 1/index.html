@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task 1</title>
+    <style>
+        /*
+        * {
+            box-sizing: border-box;
+            padding: 0;
+            margin: 0;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+        }
+
+        .center {
+            text-align: center;
+            border: 1px solid #000;
+            padding: 10px;
+        }
+
+        .bmargin {
+            margin-bottom: 15px;
+        }
+
+        .iflex {
+            display: flex;
+        }
+
+        header {
+            margin-bottom: 25px;
+        }
+
+        header .iflex {
+            width: 100%;
+        }
+
+        .hlogo {
+            width: 30%;
+            min-height: 50px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .hbanner {
+            width: 70%;
+            min-height: 50px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        header > .center {
+            min-height: 40px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+
+        main {
+            display: flex;
+            width: 100%;
+            min-height: 60vh;
+            margin-bottom: 25px;
+        }
+
+
+        main > aside {
+            width: 15%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+
+        main > div {
+            width: 70%;
+            display: flex;
+            flex-direction: column;
+        }
+
+
+        main > div > .center:first-child {
+            min-height: 80px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .middle-row {
+            display: flex;
+            width: 100%;
+            min-height: 120px;
+        }
+
+        .middle-row > .center {
+            width: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .module {
+            flex: 1;
+            min-height: 120px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        footer.center {
+            min-height: 45px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }*/
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="iflex">
+            <div class="center hlogo">Header Logo</div>
+            <div class="center hbanner">Header Banner</div>
+        </div>
+        <div class="center">Header Bar</div>
+    </header>
+
+    <main>
+        <aside class="center">Left Blocks</aside>
+
+        <div>
+            <div class="center">Center-Center Blocks</div>
+
+            <div class="middle-row">
+                <div class="center">Center-Left Blocks</div>
+                <div class="center">Center-Right Blocks</div>
+            </div>
+
+            <div class="center module">Module Contents</div>
+        </div>
+
+        <aside class="center">Right Blocks</aside>
+    </main>
+
+    <footer class="center">Footer Bar</footer>
+</body>
+
+</html>
