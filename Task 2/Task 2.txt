@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Creative Space</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <div class="logo">GEMINI<span>DESIGN</span></div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#work">Work</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h1>Building Digital Experiences</h1>
+                <p>I create clean, functional, and beautiful websites.</p>
+                <button class="cta-btn">View My Work</button>
+            </div>
+        </section>
+
+        <section id="about" class="features">
+            <div class="card">
+                <h3>Design</h3>
+                <p>Focusing on user-centric layouts and modern aesthetics.</p>
+            </div>
+            <div class="card">
+                <h3>Code</h3>
+                <p>Writing clean, efficient, and responsive HTML/CSS.</p>
+            </div>
+            <div class="card">
+                <h3>Launch</h3>
+                <p>Bringing ideas to life on the live web.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Creative Portfolio. Built with passion.</p>
+    </footer>
+
+</body>
+</html>
