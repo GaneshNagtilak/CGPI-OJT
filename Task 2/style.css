@@ -1,0 +1,179 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-image: url(images/city_view.jpg);
+    background-size: cover;
+    background-position: bottom;
+}
+
+header {
+    background-color: rgba(255, 255, 255, 0.2);
+}
+
+.navbar {
+    padding: 1em;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    background-image: linear-gradient(0deg, rgba(0, 0, 0, 0.01) 0%, rgba(0, 0, 0, 0.1) 50%, rgba(0, 0, 0, 0.2) 100%);
+}
+
+.logo {
+    background-color: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(5px);
+    border-radius: 10px;
+    color: white;
+    padding: 0.5em;
+    font-size: 2em;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 1em;
+}
+
+.nav-links>li {
+    list-style-type: none;
+}
+
+.nav-links a,
+.nav-links a:visited {
+    font-variant: small-caps;
+    font-weight: 900;
+    text-decoration: none;
+    padding: 20px;
+    color: white;
+    font-size: 1.5em;
+}
+
+.nav-links a:hover,
+.nav-links a:active {
+    color: black;
+}
+
+.hero {
+    display: flex;
+    align-items: center;
+    min-height: 80vh;
+}
+
+.hero-content {
+    width: 100%;
+    background-color: transparent;
+    backdrop-filter: blur(2px);
+    background-image: linear-gradient(90deg, rgba(0, 0, 0, 0.5) 0%, rgba(0, 0, 0, 0.3) 70%, rgba(0, 0, 0, 0) 100%);
+    padding: 4em;
+    line-height: 5em;
+}
+
+.hero-content>p {
+    margin-bottom: 1em;
+    font-size: 2em;
+    color: azure;
+}
+
+.hero-content>h1 {
+    font-size: 4em;
+    color: white;
+}
+
+.cta-btn {
+    color: black;
+    backdrop-filter: blur(20px);
+    display: inline-block;
+    padding: 1em;
+    border-radius: 10px;
+    border: 1px solid rgba(255, 255, 255, 0);
+}
+
+.cta-btn:hover {
+    border: 1px solid white;
+    backdrop-filter: blur(50px);
+    cursor: pointer;
+}
+
+.features {
+    display: flex;
+    gap: 1em;
+    margin: 2em;
+
+}
+
+.card {
+    background-color: rgba(0, 0, 0, 0.6);
+    color: white;
+    flex-basis: 1;
+    padding: 2em;
+    background-image: linear-gradient(180deg, rgba(0, 0, 0, 0.01) 0%, rgba(0, 0, 0, 0.2) 50%, rgba(0, 0, 0, 1) 100%);
+}
+
+.card>h3 {
+    font-variant: small-caps;
+    font-size: 2em;
+}
+
+.card>p {
+    font-family: 'Courier New', Courier, monospace
+}
+
+footer {
+    margin: auto;
+    background-image: linear-gradient(180deg, rgba(0, 0, 0, 0.1) 0%, rgba(0, 0, 0, 0.5) 50%, rgba(0, 0, 0, 1) 100%);
+    min-height: 5em;
+    display: block;
+    color: white;
+    text-align: center;
+    padding: 2em;
+}
+
+@media (max-width:768px) {
+    .navbar {
+        display: flex;
+        flex-wrap: nowrap;
+    }
+
+    .logo {
+        width: 33%;
+        text-align: center;
+    }
+
+    .nav-links {
+        gap: 5px;
+    }
+
+    .features {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .hero-content {
+        width: 100%;
+        background-color: transparent;
+        backdrop-filter: blur(2px);
+        background-image: linear-gradient(180deg, rgba(0, 0, 0, 0.5) 0%, rgba(0, 0, 0, 0.3) 70%, rgba(0, 0, 0, 0) 100%);
+        padding: 4em;
+        line-height: 5em;
+    }
+
+    .card {
+        background-color: rgba(0, 0, 0, 0.6);
+        color: white;
+        padding: 2em;
+        background-image: linear-gradient(-90deg, rgba(0, 0, 0, 0.01) 0%, rgba(0, 0, 0, 0.1) 30%, rgba(0, 0, 0, 0.3) 100%);
+        display:flex;
+    }
+    .card > h3 {
+        flex-basis:30%
+    }
+    .card >p {
+        place-self: center;
+        flex-basis:70%;
+    }
+}
